@@ -1,0 +1,18 @@
+[0m[[0m[0mdebug[0m] [0m[0mRunning TaskDef(gameoflifetests, org.scalatest.tools.Framework$$anon$1@7e8be6af, false, [SuiteSelector])[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mgameoflifetests:[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- EX01 - Create Blinker[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- EX02 - Create Glider[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- EX03 - Print Matrix[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- EX04 - Create a Shape[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- EX05 - Set Up Board Game[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- EX06 - Complain about Off-Board Adding[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- EX07 - Set Up Board[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- EX08 - Step Board[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- BONUS EXERCISE - Read Shape from String[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[36mRun completed in 427 milliseconds.[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[36mTotal number of tests run: 9[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[36mSuites: completed 1, aborted 0[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[36mTests: succeeded 9, failed 0, canceled 0, ignored 0, pending 0[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mAll tests passed.[0m[0m
+[0m[[0m[0mdebug[0m] [0m[0mPassed tests:[0m
+[0m[[0m[0mdebug[0m] [0m[0m	gameoflifetests[0m

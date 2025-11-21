@@ -1,0 +1,15 @@
+[0m[[0m[31merror[0m] [0m[0m[31m[31m-- [E081] Type Error: C:\DePaul\Fall2025\Homework1\hw1\src\main\scala\hw1-gameoflife.scala:233:15 [0m[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m233 |[0m    [33mnew[0m [35mShape[0m ([36ms[0m => {[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m    |[0m               ^[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0m               Missing parameter type[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0m               I could not infer the type of the parameter s[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0m               Expected type for the whole anonymous function:[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0m                 Array[Array[Int]][0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m-- [E081] Type Error: C:\DePaul\Fall2025\Homework1\hw1\src\main\scala\hw1-gameoflife.scala:234:6 [0m[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m234 |[0m      [36mline[0m => line.map{[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m    |[0m      ^^^^[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0m      Missing parameter type[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0m      I could not infer the type of the parameter line[0m
+[0m[[0m[31merror[0m] [0m[0mtwo errors found[0m
